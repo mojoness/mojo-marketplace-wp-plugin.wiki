@@ -1,0 +1,27 @@
+# Adding an EIG Module
+
+Before adding a module, it may help to [understand how EIG Modules are loaded](https://github.com/mojoness/mojo-marketplace-wp-plugin/wiki/Understanding-EIG-Modules) into WordPress.
+
+# Creating a New EIG Module
+
+1. Create a new directory -- the exact location is personal preference.
+2. Run `composer init`, setting the autoloader to include `bootstrap.php` or copy + edit [the example here](https://github.com/mojoness/mojo-marketplace-wp-plugin/wiki/Example-Module-composer.json).
+3. In your development copy of `mojo-marketplace-wp-plugin`, modify the `composer.json` with a new object in `repositories` to reference your directory on the filesystem. The example below references modules from the WordPress root directory.
+```json
+{
+  "type": "path",
+  "url": "../../../endurance-wp-module-assets",
+  "options": {
+    "symlink": true
+  }
+}
+```
+4. In the `require` object, reference your new module @dev:
+```json
+"require": {
+  ...
+  "bluehost/endurance-wp-module-SUPERAWESOMEMODULE": "@dev"
+  ...
+},
+```
+5. Run `composer install` in the `mojo-marketplace-wp-plugin` repo to regenerate the autoloader to include your module.
