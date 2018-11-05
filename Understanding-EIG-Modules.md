@@ -1,6 +1,6 @@
 # Intro
 
-In the evolving, Mojo Marketplace WordPress Plugin, we've taken a modern, modular and extendable route to register code into WordPress environments that can be programmatically and manually controlled by users and systems.
+In the evolving Mojo Marketplace WordPress Plugin, we've taken a modern, modular and extendable route to register code into WordPress environments that can be programmatically and manually controlled by users and systems.
 
 Note that throughout `mojo-`, `eig-`, `endurance-` and `bluehost-` are admittedly haphazardly used due to growing pains, and should all be taken to signify the same parent company.
 
