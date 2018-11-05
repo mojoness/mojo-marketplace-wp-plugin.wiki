@@ -5,7 +5,23 @@ Before adding a module, it may help to [understand how EIG Modules are loaded](h
 # Creating a New EIG Module
 
 1. Create a new directory -- the exact location is personal preference.
-2. Run `composer init`, setting the autoloader to include `bootstrap.php` or copy + edit [the example here](https://github.com/mojoness/mojo-marketplace-wp-plugin/wiki/Example-Module-composer.json).
+2. Run `composer init`, setting the autoloader to include `bootstrap.php`.
+```json
+{
+  "name": "bluehost/endurance-wp-module-SUPERAWESOMEMODULE",
+  "description": "Example configuration for an Endurance Module.",
+  "authors": [
+    {
+      "name": "First Lastname",
+      "email": "first.lastname@endurance.com"
+    }
+  ],
+  "autoload": {
+    "files": [
+      "bootstrap.php"
+    ]
+  }
+}```
 3. In your development copy of `mojo-marketplace-wp-plugin`, modify the `composer.json` with a new object in `repositories` to reference your directory on the filesystem. The example below references modules from the WordPress root directory.
 ```json
 {
