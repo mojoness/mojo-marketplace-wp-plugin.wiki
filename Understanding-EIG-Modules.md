@@ -20,6 +20,7 @@ Note that throughout `mojo-`, `eig-`, `endurance-` and `bluehost-` are admittedl
 * `wp_loaded`
 * `admin_menu`
 * `admin_init`
+* etc
 
 # Hooks not available to modules
 * `plugins_loaded`
