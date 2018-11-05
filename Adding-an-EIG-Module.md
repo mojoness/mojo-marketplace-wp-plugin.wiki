@@ -22,7 +22,9 @@ Before adding a module, it may help to [understand how EIG Modules are loaded](h
     ]
   }
 }```
+
 3. In your development copy of `mojo-marketplace-wp-plugin`, modify the `composer.json` with a new object in `repositories` to reference your directory on the filesystem. The example below references modules from the WordPress root directory.
+
 ```json
 {
   "type": "path",
