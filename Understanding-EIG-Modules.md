@@ -13,6 +13,7 @@ Note that throughout `mojo-`, `eig-`, `endurance-` and `bluehost-` are admittedl
 4. Each EIG module defines a bootstrap.php that is explicitly set to autoload, so when the main plugin's autoloader fires, each module's bootstrap.php is loaded -- again outside the hook cascade, but these files are effectively run during `plugins_loaded`.
 5. In the boostrap.php for each module, the module is registered with the module loader module using `eig_register_module()`. Most modules should be registered in `do_action('after_theme_setup')` and before the `do_action('init')` hook.
 6. In `bluehost/endurance-wp-module-loader`, the loader runs on `do_action('after_theme_setup')` with a priority of `100`.
+7. Any code in a module that is instantiated via `bootstrap.php` can now access the WordPress Action Hook system, starting with `init`.
 
 # Hooks available to modules:
 * `init` (first available)
